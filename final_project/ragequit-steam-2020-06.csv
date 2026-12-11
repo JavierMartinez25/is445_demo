@@ -1,0 +1,151 @@
+rank,appid,name,month,avg_players,peak_players,source
+1,730,Counter-Strike 2,2020-06,,1011177,valve
+2,570,Dota 2,2020-06,,736441,valve
+3,578080,PUBG: BATTLEGROUNDS,2020-06,,546782,valve
+4,1085660,Destiny 2,2020-06,,214725,valve
+5,105600,Terraria,2020-06,,181149,valve
+6,271590,Grand Theft Auto V Legacy,2020-06,,180466,valve
+7,359550,Tom Clancy's Rainbow Six Siege,2020-06,,126901,valve
+8,238960,Path of Exile,2020-06,,126680,valve
+9,243750,Source SDK Base 2013 Multiplayer,2020-06,,112592,valve
+10,346110,ARK: Survival Evolved,2020-06,,98500,valve
+11,1100600,Football Manager 2020,2020-06,,94447,valve
+12,252490,Rust,2020-06,,90780,valve
+13,230410,Warframe,2020-06,,81933,valve
+14,440,Team Fortress 2,2020-06,,80214,valve
+15,381210,Dead by Daylight,2020-06,,77341,valve
+16,252950,Rocket League,2020-06,,73205,valve
+17,289070,Sid Meier’s Civilization® VI,2020-06,,67952,valve
+18,1172620,Sea of Thieves: 2026 Edition,2020-06,,66906,valve
+19,594570,Total War: WARHAMMER II,2020-06,,64731,valve
+20,218620,PAYDAY 2,2020-06,,57094,valve
+21,582010,Monster Hunter: World,2020-06,,51506,valve
+22,236850,Europa Universalis IV,2020-06,,48165,valve
+23,431960,Wallpaper Engine,2020-06,,43906,valve
+24,4000,Garry's Mod,2020-06,,42795,valve
+25,1213210,Command & Conquer™ Remastered Collection,2020-06,,42587,valve
+26,306130,The Elder Scrolls® Online,2020-06,,41822,valve
+27,322330,Don't Starve Together,2020-06,,41709,valve
+28,227300,Euro Truck Simulator 2,2020-06,,37706,valve
+29,232090,Killing Floor 2,2020-06,,36028,valve
+30,292030,The Witcher 3: Wild Hunt: Remastered,2020-06,,35557,valve
+31,304930,Unturned,2020-06,,33980,valve
+32,1089350,NBA 2K20,2020-06,,33468,valve
+33,236390,War Thunder,2020-06,,32741,valve
+34,394360,Hearts of Iron IV,2020-06,,32707,valve
+35,8930,Sid Meier's Civilization® V,2020-06,,31958,valve
+36,444200,World of Tanks Blitz,2020-06,,30081,valve
+37,1113000,Persona 4 Golden,2020-06,,29984,valve
+38,489830,The Elder Scrolls V: Skyrim Special Edition,2020-06,,29581,valve
+39,251570,7 Days to Die,2020-06,,28367,valve
+40,526870,Satisfactory,2020-06,,27439,valve
+41,291550,Brawlhalla,2020-06,,26817,valve
+42,261550,Mount & Blade II: Bannerlord,2020-06,,26245,valve
+43,787860,Farming Simulator 19,2020-06,,26029,valve
+44,813780,Age of Empires II: Definitive Edition,2020-06,,26023,valve
+45,107410,Arma 3,2020-06,,25820,valve
+46,39210,FINAL FANTASY XIV Online,2020-06,,25333,valve
+47,413150,Stardew Valley,2020-06,,24825,valve
+48,386360,SMITE®,2020-06,,24763,valve
+49,582660,Black Desert,2020-06,,24667,valve
+50,221100,DayZ,2020-06,,24313,valve
+51,550,Left 4 Dead 2,2020-06,,23566,valve
+52,359320,Elite Dangerous,2020-06,,21734,valve
+53,281990,Stellaris,2020-06,,21726,valve
+54,10,Counter-Strike,2020-06,,21656,valve
+55,255710,Cities: Skylines,2020-06,,21517,valve
+56,377160,Fallout 4,2020-06,,21126,valve
+57,374320,DARK SOULS™ III,2020-06,,20899,valve
+58,1174180,Red Dead Redemption 2,2020-06,,20334,valve
+59,435150,Divinity: Original Sin 2 - Definitive Edition,2020-06,,20178,valve
+60,294100,RimWorld,2020-06,,20073,valve
+61,444090,Paladins®,2020-06,,19166,valve
+62,453480,Shadowverse,2020-06,,19084,valve
+63,397540,Borderlands 3,2020-06,,18735,valve
+64,996470,eFootball PES 2020,2020-06,,18197,valve
+65,518790,theHunter: Call of the Wild™,2020-06,,18081,valve
+66,262060,Darkest Dungeon®,2020-06,,17636,valve
+67,477160,Human Fall Flat,2020-06,,17550,valve
+68,440900,Conan Exiles Enhanced,2020-06,,17483,valve
+69,552990,World of Warships,2020-06,,17330,valve
+70,242760,The Forest,2020-06,,16481,valve
+71,286160,Tabletop Simulator,2020-06,,16295,valve
+72,1281930,tModLoader,2020-06,,16142,valve
+73,872790,Football Manager 2019,2020-06,,16092,valve
+74,1151340,Fallout 76,2020-06,,15802,valve
+75,438100,VRChat,2020-06,,15781,valve
+76,969990,SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated,2020-06,,15419,valve
+77,480,Spacewar,2020-06,,15388,valve
+78,812140,Assassin's Creed® Odyssey,2020-06,,14389,valve
+79,239140,Dying Light,2020-06,,14387,valve
+80,221380,Age of Empires II (Retired),2020-06,,14248,valve
+81,960090,Bloons TD 6,2020-06,,14158,valve
+82,427520,Factorio,2020-06,,13952,valve
+83,387990,Scrap Mechanic,2020-06,,13807,valve
+84,1237970,Titanfall® 2,2020-06,,13603,valve
+85,594650,Hunt: Showdown 1896,2020-06,,12862,valve
+86,1102190,Monster Train,2020-06,,12742,valve
+87,72850,The Elder Scrolls V: Skyrim,2020-06,,12658,valve
+88,548430,Deep Rock Galactic,2020-06,,12197,valve
+89,244850,Space Engineers,2020-06,,12019,valve
+90,275850,No Man's Sky,2020-06,,11978,valve
+91,779340,Total War: THREE KINGDOMS,2020-06,,11977,valve
+92,376210,The Isle,2020-06,,11973,valve
+93,408900,Unfortunate Spacemen,2020-06,,11823,valve
+94,203770,Crusader Kings II,2020-06,,11756,valve
+95,648800,Raft,2020-06,,11373,valve
+96,976730,Halo: The Master Chief Collection,2020-06,,11112,valve
+97,457140,Oxygen Not Included,2020-06,,10810,valve
+98,601510,Yu-Gi-Oh! Duel Links,2020-06,,10725,valve
+99,242700,Injustice: Gods Among Us Ultimate Edition,2020-06,,10344,valve
+100,220200,Kerbal Space Program,2020-06,,10237,valve
+101,880940,Pummel Party,2020-06,,10125,valve
+102,219990,Grim Dawn,2020-06,,9931,valve
+103,214950,Total War: ROME II - Emperor Edition,2020-06,,9886,valve
+104,304390,FOR HONOR™,2020-06,,9795,valve
+105,49520,Borderlands 2,2020-06,,9511,valve
+106,761890,Albion Online,2020-06,,9404,valve
+107,1046930,Dota Underlords,2020-06,,9362,valve
+108,646570,Slay the Spire,2020-06,,9186,valve
+109,383120,Empyrion - Galactic Survival,2020-06,,8829,valve
+110,814380,Sekiro™: Shadows Die Twice - GOTY Edition,2020-06,,8767,valve
+111,629520,Soundpad,2020-06,,8649,valve
+112,231430,Company of Heroes 2,2020-06,,8575,valve
+113,903950,Last Oasis,2020-06,,8492,valve
+114,835570,Conqueror's Blade,2020-06,,8367,valve
+115,955900,Amazing Cultivation Simulator,2020-06,,8290,valve
+116,250900,The Binding of Isaac: Rebirth,2020-06,,8101,valve
+117,815370,Green Hell,2020-06,,8096,valve
+118,1258080,Shop Titans,2020-06,,7983,valve
+119,601840,Griftlands,2020-06,,7693,valve
+120,240,Counter-Strike: Source,2020-06,,7370,valve
+121,1147690,NGU IDLE,2020-06,,7346,valve
+122,552500,Warhammer: Vermintide 2,2020-06,,7344,valve
+123,367520,Hollow Knight,2020-06,,7253,valve
+124,1161580,Hardspace: Shipbreaker,2020-06,,7221,valve
+125,379430,Kingdom Come: Deliverance,2020-06,,7198,valve
+126,836620,Black Desert,2020-06,,7189,valve
+127,1222140,Detroit: Become Human,2020-06,,7153,valve
+128,268500,XCOM® 2,2020-06,,7131,valve
+129,1217060,Gunfire Reborn,2020-06,,7114,valve
+130,386180,Crossout,2020-06,,7097,valve
+131,3590,Plants vs. Zombies GOTY Edition,2020-06,,6969,valve
+132,48700,Mount & Blade: Warband,2020-06,,6962,valve
+133,311210,Call of Duty®: Black Ops III,2020-06,,6827,valve
+134,8500,EVE Online,2020-06,,6818,valve
+135,322170,Geometry Dash,2020-06,,6629,valve
+136,201270,Total War: SHOGUN 2,2020-06,,6626,valve
+137,1260320,Party Animals,2020-06,,6614,valve
+138,211820,Starbound,2020-06,,6553,valve
+139,928600,F1 2019,2020-06,,6477,valve
+140,629760,MORDHAU,2020-06,,6432,valve
+141,766570,Russian Fishing 4,2020-06,,6133,valve
+142,270880,American Truck Simulator,2020-06,,6120,valve
+143,627690,Idle Champions of the Forgotten Realms,2020-06,,6068,valve
+144,666140,My Time at Portia,2020-06,,6046,valve
+145,244210,Assetto Corsa,2020-06,,5996,valve
+146,632360,Risk of Rain 2,2020-06,,5870,valve
+147,1030210,Torchlight III,2020-06,,5692,valve
+148,581320,Insurgency: Sandstorm,2020-06,,5562,valve
+149,22380,Fallout: New Vegas,2020-06,,5411,valve
+150,216150,MapleStory,2020-06,,4710,valve
