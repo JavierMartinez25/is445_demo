@@ -1,0 +1,151 @@
+rank,appid,name,month,avg_players,peak_players,source
+1,730,Counter-Strike 2,2022-10,,1090858,valve
+2,570,Dota 2,2022-10,,1042939,valve
+3,578080,PUBG: BATTLEGROUNDS,2022-10,,442148,valve
+4,1172470,Apex Legends™,2022-10,,387748,valve
+5,1938090,Call of Duty®,2022-10,,263174,valve
+6,1599340,Lost Ark,2022-10,,258778,valve
+7,271590,Grand Theft Auto V Legacy,2022-10,,169332,valve
+8,1203220,NARAKA: BLADEPOINT,2022-10,,162620,valve
+9,440,Team Fortress 2,2022-10,,128433,valve
+10,252490,Rust,2022-10,,120597,valve
+11,1091500,Cyberpunk 2077,2022-10,,118298,valve
+12,431960,Wallpaper Engine,2022-10,,118041,valve
+13,105600,Terraria,2022-10,,115063,valve
+14,1085660,Destiny 2,2022-10,,103063,valve
+15,1222670,The Sims™ 4,2022-10,,96328,valve
+16,1222680,Need for Speed™ Heat,2022-10,,86196,valve
+17,236390,War Thunder,2022-10,,81761,valve
+18,1811260,EA SPORTS™ FIFA 23,2022-10,,78449,valve
+19,346110,ARK: Survival Evolved,2022-10,,76231,valve
+20,242760,The Forest,2022-10,,76226,valve
+21,304930,Unturned,2022-10,,74860,valve
+22,394360,Hearts of Iron IV,2022-10,,70997,valve
+23,529340,Victoria 3,2022-10,,70100,valve
+24,1063730,New World: Aeternum,2022-10,,69785,valve
+25,381210,Dead by Daylight,2022-10,,67598,valve
+26,289070,Sid Meier’s Civilization® VI,2022-10,,62326,valve
+27,294100,RimWorld,2022-10,,60789,valve
+28,1446780,MONSTER HUNTER RISE,2022-10,,59195,valve
+29,261550,Mount & Blade II: Bannerlord,2022-10,,58672,valve
+30,1569040,Football Manager 2022,2022-10,,58372,valve
+31,218620,PAYDAY 2,2022-10,,57555,valve
+32,221100,DayZ,2022-10,,57465,valve
+33,230410,Warframe,2022-10,,55683,valve
+34,359550,Tom Clancy's Rainbow Six Siege,2022-10,,54972,valve
+35,322330,Don't Starve Together,2022-10,,52815,valve
+36,1142710,Total War: WARHAMMER III,2022-10,,48695,valve
+37,1549250,UNDECEMBER: The Farside,2022-10,,46103,valve
+38,227300,Euro Truck Simulator 2,2022-10,,45544,valve
+39,1677740,Stumble Guys,2022-10,,43705,valve
+40,1904540,Football Manager 2023,2022-10,,42938,valve
+41,252950,Rocket League,2022-10,,42576,valve
+42,251570,7 Days to Die,2022-10,,41863,valve
+43,1623660,MIR4,2022-10,,41063,valve
+44,739630,Phasmophobia,2022-10,,40544,valve
+45,4000,Garry's Mod,2022-10,,40148,valve
+46,1245620,ELDEN RING,2022-10,,39830,valve
+47,39210,FINAL FANTASY XIV Online,2022-10,,38021,valve
+48,1506830,FIFA 22,2022-10,,37992,valve
+49,1248130,Farming Simulator 22,2022-10,,37927,valve
+50,1449850,Yu-Gi-Oh! Master Duel,2022-10,,37536,valve
+51,1174180,Red Dead Redemption 2,2022-10,,36196,valve
+52,1687950,Persona 5 Royal,2022-10,,35474,valve
+53,1794680,Vampire Survivors,2022-10,,35413,valve
+54,413150,Stardew Valley,2022-10,,35215,valve
+55,489830,The Elder Scrolls V: Skyrim Special Edition,2022-10,,35021,valve
+56,108600,Project Zomboid,2022-10,,33550,valve
+57,838350,The Scroll of Taiwu : Beyond The Dome,2022-10,,33243,valve
+58,444200,World of Tanks Blitz,2022-10,,32938,valve
+59,438100,VRChat,2022-10,,32433,valve
+60,594650,Hunt: Showdown 1896,2022-10,,31893,valve
+61,1281930,tModLoader,2022-10,,31729,valve
+62,377160,Fallout 4,2022-10,,31158,valve
+63,1942280,Brotato,2022-10,,30409,valve
+64,238960,Path of Exile,2022-10,,28145,valve
+65,236850,Europa Universalis IV,2022-10,,27790,valve
+66,239140,Dying Light,2022-10,,27654,valve
+67,962130,Grounded,2022-10,,27478,valve
+68,526870,Satisfactory,2022-10,,27449,valve
+69,292030,The Witcher 3: Wild Hunt: Remastered,2022-10,,27376,valve
+70,550,Left 4 Dead 2,2022-10,,26961,valve
+71,960090,Bloons TD 6,2022-10,,25446,valve
+72,582010,Monster Hunter: World,2022-10,,25438,valve
+73,440900,Conan Exiles Enhanced,2022-10,,25339,valve
+74,1158310,Crusader Kings III,2022-10,,25099,valve
+75,255710,Cities: Skylines,2022-10,,24733,valve
+76,892970,Valheim,2022-10,,24594,valve
+77,281990,Stellaris,2022-10,,24580,valve
+78,1496790,Gotham Knights,2022-10,,24138,valve
+79,1293830,Forza Horizon 4,2022-10,,23799,valve
+80,8930,Sid Meier's Civilization® V,2022-10,,23558,valve
+81,813780,Age of Empires II: Definitive Edition,2022-10,,23005,valve
+82,107410,Arma 3,2022-10,,22818,valve
+83,306130,The Elder Scrolls® Online,2022-10,,22021,valve
+84,582660,Black Desert,2022-10,,21849,valve
+85,1974050,Torchlight: Infinite,2022-10,,21030,valve
+86,1919590,NBA 2K23,2022-10,,20412,valve
+87,275850,No Man's Sky,2022-10,,20397,valve
+88,1418630,Dread Hunger,2022-10,,20247,valve
+89,1238810,Battlefield™ V,2022-10,,19733,valve
+90,1329410,雀魂麻將(MahjongSoul),2022-10,,19076,valve
+91,1172620,Sea of Thieves: 2026 Edition,2022-10,,19005,valve
+92,812140,Assassin's Creed® Odyssey,2022-10,,18877,valve
+93,291550,Brawlhalla,2022-10,,18790,valve
+94,427520,Factorio,2022-10,,18636,valve
+95,250900,The Binding of Isaac: Rebirth,2022-10,,18359,valve
+96,1151340,Fallout 76,2022-10,,17938,valve
+97,1551360,Forza Horizon 5,2022-10,,17823,valve
+98,513710,SCUM,2022-10,,17527,valve
+99,386360,SMITE®,2022-10,,17198,valve
+100,629520,Soundpad,2022-10,,16801,valve
+101,322170,Geometry Dash,2022-10,,16400,valve
+102,648800,Raft,2022-10,,16138,valve
+103,2087030,Shatterline,2022-10,,16034,valve
+104,1644960,NBA 2K22,2022-10,,15641,valve
+105,1468810,鬼谷八荒 Tale of Immortal,2022-10,,15474,valve
+106,1466860,Age of Empires IV: Anniversary Edition,2022-10,,15268,valve
+107,548430,Deep Rock Galactic,2022-10,,15257,valve
+108,1789480,Marauders,2022-10,,14332,valve
+109,1196590,Resident Evil Village,2022-10,,14290,valve
+110,284160,BeamNG.drive,2022-10,,14101,valve
+111,945360,Among Us,2022-10,,13700,valve
+112,10,Counter-Strike,2022-10,,13298,valve
+113,1604030,V Rising,2022-10,,13075,valve
+114,435150,Divinity: Original Sin 2 - Definitive Edition,2022-10,,12663,valve
+115,552990,World of Warships,2022-10,,12593,valve
+116,393380,Squad,2022-10,,12499,valve
+117,1097150,Fall Guys,2022-10,,12463,valve
+118,1238840,Battlefield™ 1,2022-10,,12065,valve
+119,1267910,Melvor Idle,2022-10,,11867,valve
+120,244210,Assetto Corsa,2022-10,,11812,valve
+121,505460,Foxhole,2022-10,,11302,valve
+122,457140,Oxygen Not Included,2022-10,,11300,valve
+123,367520,Hollow Knight,2022-10,,11136,valve
+124,356190,Middle-earth™: Shadow of War™,2022-10,,11123,valve
+125,1401590,Disney Dreamlight Valley,2022-10,,11036,valve
+126,779340,Total War: THREE KINGDOMS,2022-10,,10523,valve
+127,1184370,Pathfinder: Wrath of the Righteous - Enhanced Edition,2022-10,,10397,valve
+128,1454400,Cookie Clicker,2022-10,,10264,valve
+129,766570,Russian Fishing 4,2022-10,,10257,valve
+130,602960,Barotrauma,2022-10,,10227,valve
+131,477160,Human Fall Flat,2022-10,,10200,valve
+132,646570,Slay the Spire,2022-10,,10063,valve
+133,1273400,Construction Simulator,2022-10,,10011,valve
+134,1176470,Terra Invicta,2022-10,,9826,valve
+135,444090,Paladins®,2022-10,,9728,valve
+136,1665460,eFootball™,2022-10,,9639,valve
+137,594570,Total War: WARHAMMER II,2022-10,,9219,valve
+138,1997040,MARVEL SNAP,2022-10,,9191,valve
+139,1599600,PlateUp!,2022-10,,9152,valve
+140,632360,Risk of Rain 2,2022-10,,9088,valve
+141,814380,Sekiro™: Shadows Die Twice - GOTY Edition,2022-10,,9067,valve
+142,1263850,Football Manager 2021,2022-10,,8754,valve
+143,1869590,Omega Strikers,2022-10,,8574,valve
+144,1517290,Battlefield™ 2042,2022-10,,8447,valve
+145,3590,Plants vs. Zombies GOTY Edition,2022-10,,8328,valve
+146,270880,American Truck Simulator,2022-10,,8055,valve
+147,1818750,MultiVersus,2022-10,,7899,valve
+148,1258080,Shop Titans,2022-10,,7449,valve
+149,627690,Idle Champions of the Forgotten Realms,2022-10,,6899,valve
+150,1118200,People Playground,2022-10,,6750,valve
