@@ -8,7 +8,7 @@ st.set_page_config(
 )
 
 st.title("Did Terraria's Updates Bring Players Back?")
-st.caption("By YOUR NAME")
+st.caption("By Javier Martinez")
 
 st.write(
     "Terraria is a game where players explore, build, and collect "
