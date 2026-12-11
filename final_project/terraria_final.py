@@ -3,15 +3,20 @@ import altair as alt
 import pandas as pd
 
 st.set_page_config(
-    page_title="Terraria Through the Updates",
+    page_title="Did Terraria's Updates Bring Players Back?",
     layout="wide"
 )
 
-st.title("Terraria Through the Updates")
+st.title("Did Terraria's Updates Bring Players Back?")
 st.caption("By Javier Martinez")
 
 st.write(
-    "Terraria is a game where players explore, build, and collect items. Over the years, updates have added more content to the game. I wanted to explore which updates introduced the most items and what types of items were added."
+    "Terraria is a game where players explore, build, and collect "
+    "items. Years after its release, major updates are still giving "
+    "players new things to discover. But do those updates bring people "
+    "back? I looked at the items introduced in Terraria and Steam player "
+    "counts around two major updates: Journey's End in 2020 and Labor "
+    "of Love in 2022."
 )
 
 data_url = (
@@ -31,13 +36,46 @@ def load_data():
 
 df = load_data()
 
-version_order = sorted(df["version"].unique())
-
-version_counts = (
-    df.groupby("version")["id"]
-    .nunique()
-    .reset_index(name="items")
+# Load the additional dataset from the original downloaded CSV files
+player_url = (
+    "https://raw.githubusercontent.com/JavierMartinez25/"
+    "is445_demo/main/final_project/"
 )
+
+player_files = [
+    "ragequit-steam-2020-04.csv",
+    "ragequit-steam-2020-05.csv",
+    "ragequit-steam-2020-06.csv",
+    "ragequit-steam-2022-08.csv",
+    "ragequit-steam-2022-10.csv",
+    "ragequit-steam-2022-11.csv"
+]
+
+@st.cache_data
+def load_player_data():
+    player_data = []
+
+    for file in player_files:
+        month_data = pd.read_csv(player_url + file)
+        month_data = month_data[month_data["appid"] == 105600]
+        player_data.append(month_data)
+
+    players = pd.concat(player_data, ignore_index=True)
+    players["peak_players"] = pd.to_numeric(players["peak_players"])
+    players = players.sort_values("month")
+    players["month_label"] = (
+        pd.to_datetime(players["month"]).dt.strftime("%b %Y")
+    )
+    players["update"] = players["month"].apply(
+        lambda month: "Journey's End" if month.startswith("2020")
+        else "Labor of Love"
+    )
+
+    return players
+
+players = load_player_data()
+
+version_order = sorted(df["version"].unique())
 
 category_df = df.explode("categories")
 category_df = category_df.dropna(subset=["categories"])
@@ -53,60 +91,94 @@ category_df = category_df[
     category_df["categories"].isin(top_categories)
 ]
 
-category_counts = (
-    category_df.groupby("categories")["id"]
-    .nunique()
-    .reset_index(name="items")
-    .sort_values("items", ascending=False)
-)
-
 category_version_counts = (
     category_df.groupby(["version", "categories"])["id"]
     .nunique()
     .reset_index(name="items")
 )
 
-st.header("Which Terraria Updates Added the Most Items?")
 
-version_chart = (
-    alt.Chart(version_counts)
-    .mark_bar(color="#245C33")
+# Contextual visualization 1: Steam player counts
+st.header("Did Player Counts Rise Around the Updates?")
+
+st.write(
+    "Journey's End came out in May 2020, and Labor of Love arrived "
+    "in September 2022. This chart compares the highest numbers of "
+    "people playing Terraria on Steam at the same time during selected "
+    "months around those updates. These are monthly peaks, not the "
+    "total number of people who played."
+)
+
+month_order = [
+    "Apr 2020", "May 2020", "Jun 2020",
+    "Aug 2022", "Oct 2022", "Nov 2022"
+]
+
+player_chart = (
+    alt.Chart(players)
+    .mark_bar()
     .encode(
         x=alt.X(
-            "version:N",
-            sort=version_order,
-            title="Game Version",
-            axis=alt.Axis(labelAngle=-45)
+            "month_label:N",
+            sort=month_order,
+            title="Month",
+            axis=alt.Axis(labelAngle=-30)
         ),
         y=alt.Y(
-            "items:Q",
-            title="Number of Items",
+            "peak_players:Q",
+            title="Peak Concurrent Steam Players",
             scale=alt.Scale(zero=True)
         ),
+        color=alt.Color(
+            "update:N",
+            title="Major Update",
+            scale=alt.Scale(
+                domain=["Journey's End", "Labor of Love"],
+                range=["#245C33", "#8B5E34"]
+            )
+        ),
         tooltip=[
-            alt.Tooltip("version:N", title="Game Version"),
-            alt.Tooltip("items:Q", title="Items")
+            alt.Tooltip("month_label:N", title="Month"),
+            alt.Tooltip("update:N", title="Update"),
+            alt.Tooltip("peak_players:Q", title="Peak Players", format=",")
         ]
     )
     .properties(
         width=700,
         height=350,
-        title="Items Introduced by Game Version"
+        title="Peak Terraria Players Around Two Major Updates"
     )
 )
 
-st.write(
-    "The first chart compares how many items were introduced in different Terraria updates. I used a bar chart because it makes it easier to see which versions added the most content. Version 1.2 stands out with over 2,000 items, which is much higher than the other updates. Versions 1.3 and 1.4.0 also introduced a large number of items, while some smaller updates added much less. This shows that Terraria's updates have varied a lot in size. However, the number of items alone doesn't tell us what kinds of content were added, which is what I wanted to explore next."
-)
+st.altair_chart(player_chart, use_container_width=True)
 
-st.altair_chart(version_chart, use_container_width=True)
+peaks = players.set_index("month")["peak_players"]
+
+st.write(
+    f"In May 2020, the monthly peak reached {peaks['2020-05']:,.0f} "
+    "players, much higher than the month before Journey's End. "
+    f"By June it had fallen to {peaks['2020-06']:,.0f}, but that was "
+    "still above April's level. The same general pattern appears "
+    "around Labor of Love: October 2022 had a higher peak than "
+    "August, followed by a lower peak in November. So the updates "
+    "were followed by noticeable bursts of activity, but the peaks "
+    "did not stay as high."
+)
 
 st.divider()
 
+
+# Interactive Visualization (kept from the approved project)
 st.header("What Types of Items Were Added?")
 
 st.write(
-    "The heatmap takes a closer look at the eight most common item categories across different Terraria updates. These include things like weapons, furniture, accessories, and crafting materials, which players use to create other items. Each square represents the number of items from a category introduced in a particular version. I used a light-to-dark green color scale because it makes larger numbers easier to identify while matching Terraria's forest theme. Users can click on a square to select a game version, and the bar chart below will update to show the item categories for that version. This makes it easier to see how the types of content added to the game have changed over time."
+    "The heatmap compares the eight most common item categories "
+    "across different game versions. Darker green squares "
+    "represent more items. Users can click on a square to "
+    "select a game version, and the bar chart below updates "
+    "to show the item categories for that version. This makes "
+    "it easier to see how different updates added different "
+    "types of content."
 )
 
 click = alt.selection_point(
@@ -196,41 +268,90 @@ chart = alt.vconcat(
 
 st.altair_chart(chart, use_container_width=True)
 
-st.divider()
-
-st.header("Which Item Categories Are Most Common?")
-
 st.write(
-    "The final chart shows the eight most common item categories in Terraria across all the updates in the dataset. Furniture has the highest number of items, followed by crafting materials. I used a horizontal bar chart because it makes comparing the categories easier, especially since some have longer names. I also used earthy brown colors to match the game's overall theme. One thing to keep in mind is that some items belong to more than one category, so the totals can overlap. Looking at all three visualizations together gives a better understanding of how Terraria has expanded and what types of content make up the game."
+    "The heatmap shows what was added to the game, but item counts "
+    "alone cannot tell us how many people returned to play. The Steam "
+    "data helps us look at the other side of the story: whether more "
+    "players were online around these updates."
 )
 
-category_chart = (
-    alt.Chart(category_counts)
+st.divider()
+
+
+# Contextual visualization 2: compare the later months with before
+st.header("Did the Player Count Stay Higher Afterward?")
+
+st.write(
+    "A large spike can fade quickly, so I compared one month before "
+    "each update with a later month after its release. For Journey's "
+    "End, I compared April with June 2020. For Labor of Love, I "
+    "compared August with November 2022. This chart shows how much "
+    "higher the later monthly peak was in each case."
+)
+
+comparison = pd.DataFrame({
+    "update": ["Journey's End", "Labor of Love"],
+    "before": [peaks["2020-04"], peaks["2022-08"]],
+    "later": [peaks["2020-06"], peaks["2022-11"]]
+})
+
+comparison["change_percent"] = (
+    (comparison["later"] / comparison["before"] - 1) * 100
+)
+
+comparison_chart = (
+    alt.Chart(comparison)
     .mark_bar(color="#8B5E34")
     .encode(
         x=alt.X(
-            "items:Q",
-            title="Number of Items",
+            "change_percent:Q",
+            title="Increase in Monthly Peak Players (%)",
             scale=alt.Scale(zero=True)
         ),
         y=alt.Y(
-            "categories:N",
-            sort="-x",
-            title="Item Category"
+            "update:N",
+            sort=["Journey's End", "Labor of Love"],
+            title="Major Update"
         ),
         tooltip=[
-            alt.Tooltip("categories:N", title="Category"),
-            alt.Tooltip("items:Q", title="Items")
+            alt.Tooltip("update:N", title="Update"),
+            alt.Tooltip("before:Q", title="Before", format=","),
+            alt.Tooltip("later:Q", title="Later", format=","),
+            alt.Tooltip("change_percent:Q", title="Increase (%)", format=".1f")
         ]
     )
     .properties(
         width=700,
-        height=350,
-        title="Top 8 Terraria Item Categories"
+        height=260,
+        title="How Much Higher Were the Later Monthly Peaks?"
     )
 )
 
-st.altair_chart(category_chart, use_container_width=True)
+st.altair_chart(comparison_chart, use_container_width=True)
+
+st.write(
+    f"The later monthly peak was {comparison.loc[0, 'change_percent']:.1f}% "
+    "higher than the earlier one around Journey's End and "
+    f"{comparison.loc[1, 'change_percent']:.1f}% higher around Labor "
+    "of Love. The months are not equally far from the two release "
+    "dates, so this comparison is descriptive rather than a measure "
+    "of each update's exact effect."
+)
+
+st.divider()
+
+st.header("Conclusion")
+
+st.write(
+    "Terraria's two major updates were followed by much higher "
+    "monthly Steam player peaks than before release. Journey's End "
+    "had the biggest spike in the months I checked, and both updates "
+    "still had higher peaks in later months even after their initial "
+    "surges faded. That suggests the game attracted renewed activity "
+    "around major releases. But these six monthly snapshots cannot "
+    "prove the updates caused the increases or show exactly how long "
+    "the extra interest lasted."
+)
 
 st.divider()
 
@@ -239,9 +360,12 @@ st.header("Data Sources")
 st.markdown(
     "- [Terraria Progress Tracker Dataset](https://github.com/Doeschi/Terraria-Progress-Tracker/blob/main/pipeline/data_readable/items.json)\n"
     "- [Dataset Documentation](https://github.com/Doeschi/Terraria-Progress-Tracker/blob/main/pipeline/data_readable/README.md)\n"
-    "- [Terraria Wiki](https://terraria.wiki.gg/)\n\n"
-    "Both contextual visualizations were created by me using "
-    "Python, pandas, and Altair. The code for both charts is "
-    "available in my [GitHub repository](https://github.com/JavierMartinez25/is445_demo/blob/main/final_project/terraria_final.py).\n\n"
-    "The dataset is derived from the Terraria Wiki and uses "
-    "the CC BY-NC-SA 4.0 license.")
+    "- [RageQuit.gg Steam Player Data](https://ragequit.gg/steam-charts/data/)\n"
+    "- [Terraria Update Release Dates](https://terraria.wiki.gg/wiki/Versions)\n"
+    "- [Code for My Visualizations](https://github.com/JavierMartinez25/is445_demo/blob/main/final_project/terraria_final.py)\n\n"
+    "I created both supporting visualizations using the original "
+    "RageQuit.gg CSV files. The Terraria item dataset comes from "
+    "the Terraria Wiki and is licensed under CC BY-NC-SA 4.0. "
+    "The RageQuit data reports peak concurrent Steam players, "
+    "not total unique players."
+)
