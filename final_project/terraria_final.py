@@ -275,6 +275,20 @@ st.write(
     "players were online around these updates."
 )
 
+st.markdown(
+    "One update that stands out is version 1.2, which was released "
+    "in September 2013. This update introduced over 1,000 new items, "
+    "along with new areas, enemies, and bosses. This helps explain "
+    "why version 1.2 has so many items compared to other updates. "
+    "It was a major expansion that gave players much more to "
+    "explore and collect. "
+    "[Source: Terraria Wiki](https://terraria.wiki.gg/wiki/1.2)"
+)
+
+st.markdown(
+    "[Source: Terraria Wiki](https://terraria.wiki.gg/wiki/1.2)"
+)
+
 st.divider()
 
 
