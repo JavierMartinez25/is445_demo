@@ -275,7 +275,6 @@ st.write(
     "players were online around these updates."
 )
 
-<<<<<<< HEAD
 st.markdown(
     "One update that stands out is version 1.2, which was released "
     "in September 2013. This update introduced over 1,000 new items, "
@@ -290,8 +289,6 @@ st.markdown(
     "[Source: Terraria Wiki](https://terraria.wiki.gg/wiki/1.2)"
 )
 
-=======
->>>>>>> d0616fcda2ab0005e30a113e31f9171b1248fee1
 st.divider()
 
 
