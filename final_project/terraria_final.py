@@ -36,7 +36,6 @@ def load_data():
 
 df = load_data()
 
-# Load the additional dataset from the original downloaded CSV files
 player_url = (
     "https://raw.githubusercontent.com/JavierMartinez25/"
     "is445_demo/main/final_project/"
@@ -97,78 +96,6 @@ category_version_counts = (
     .reset_index(name="items")
 )
 
-
-# Contextual visualization 1: Steam player counts
-st.header("Did Player Counts Rise Around the Updates?")
-
-st.write(
-    "Journey's End came out in May 2020, and Labor of Love arrived "
-    "in September 2022. This chart compares the highest numbers of "
-    "people playing Terraria on Steam at the same time during selected "
-    "months around those updates. These are monthly peaks, not the "
-    "total number of people who played."
-)
-
-month_order = [
-    "Apr 2020", "May 2020", "Jun 2020",
-    "Aug 2022", "Oct 2022", "Nov 2022"
-]
-
-player_chart = (
-    alt.Chart(players)
-    .mark_bar()
-    .encode(
-        x=alt.X(
-            "month_label:N",
-            sort=month_order,
-            title="Month",
-            axis=alt.Axis(labelAngle=-30)
-        ),
-        y=alt.Y(
-            "peak_players:Q",
-            title="Peak Concurrent Steam Players",
-            scale=alt.Scale(zero=True)
-        ),
-        color=alt.Color(
-            "update:N",
-            title="Major Update",
-            scale=alt.Scale(
-                domain=["Journey's End", "Labor of Love"],
-                range=["#245C33", "#8B5E34"]
-            )
-        ),
-        tooltip=[
-            alt.Tooltip("month_label:N", title="Month"),
-            alt.Tooltip("update:N", title="Update"),
-            alt.Tooltip("peak_players:Q", title="Peak Players", format=",")
-        ]
-    )
-    .properties(
-        width=700,
-        height=350,
-        title="Peak Terraria Players Around Two Major Updates"
-    )
-)
-
-st.altair_chart(player_chart, use_container_width=True)
-
-peaks = players.set_index("month")["peak_players"]
-
-st.write(
-    f"In May 2020, the monthly peak reached {peaks['2020-05']:,.0f} "
-    "players, much higher than the month before Journey's End. "
-    f"By June it had fallen to {peaks['2020-06']:,.0f}, but that was "
-    "still above April's level. The same general pattern appears "
-    "around Labor of Love: October 2022 had a higher peak than "
-    "August, followed by a lower peak in November. So the updates "
-    "were followed by noticeable bursts of activity, but the peaks "
-    "did not stay as high."
-)
-
-st.divider()
-
-
-# Interactive Visualization (kept from the approved project)
 st.header("What Types of Items Were Added?")
 
 st.write(
@@ -287,8 +214,74 @@ st.markdown(
 
 st.divider()
 
+st.header("Did Player Counts Rise Around the Updates?")
 
-# Contextual visualization 2: compare the later months with before
+st.write(
+    "Journey's End came out in May 2020, and Labor of Love arrived "
+    "in September 2022. This chart compares the highest numbers of "
+    "people playing Terraria on Steam at the same time during selected "
+    "months around those updates. These are monthly peaks, not the "
+    "total number of people who played."
+)
+
+month_order = [
+    "Apr 2020", "May 2020", "Jun 2020",
+    "Aug 2022", "Oct 2022", "Nov 2022"
+]
+
+player_chart = (
+    alt.Chart(players)
+    .mark_bar()
+    .encode(
+        x=alt.X(
+            "month_label:N",
+            sort=month_order,
+            title="Month",
+            axis=alt.Axis(labelAngle=-30)
+        ),
+        y=alt.Y(
+            "peak_players:Q",
+            title="Peak Concurrent Steam Players",
+            scale=alt.Scale(zero=True)
+        ),
+        color=alt.Color(
+            "update:N",
+            title="Major Update",
+            scale=alt.Scale(
+                domain=["Journey's End", "Labor of Love"],
+                range=["#245C33", "#8B5E34"]
+            )
+        ),
+        tooltip=[
+            alt.Tooltip("month_label:N", title="Month"),
+            alt.Tooltip("update:N", title="Update"),
+            alt.Tooltip("peak_players:Q", title="Peak Players", format=",")
+        ]
+    )
+    .properties(
+        width=700,
+        height=350,
+        title="Peak Terraria Players Around Two Major Updates"
+    )
+)
+
+st.altair_chart(player_chart, use_container_width=True)
+
+peaks = players.set_index("month")["peak_players"]
+
+st.write(
+    f"In May 2020, the monthly peak reached {peaks['2020-05']:,.0f} "
+    "players, much higher than the month before Journey's End. "
+    f"By June it had fallen to {peaks['2020-06']:,.0f}, but that was "
+    "still above April's level. The same general pattern appears "
+    "around Labor of Love: October 2022 had a higher peak than "
+    "August, followed by a lower peak in November. So the updates "
+    "were followed by noticeable bursts of activity, but the peaks "
+    "did not stay as high."
+)
+
+st.divider()
+
 st.header("Did the Player Count Stay Higher Afterward?")
 
 st.write(
