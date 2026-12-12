@@ -285,10 +285,6 @@ st.markdown(
     "[Source: Terraria Wiki](https://terraria.wiki.gg/wiki/1.2)"
 )
 
-st.markdown(
-    "[Source: Terraria Wiki](https://terraria.wiki.gg/wiki/1.2)"
-)
-
 st.divider()
 
 
